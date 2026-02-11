@@ -15,9 +15,6 @@ export default function Footer() {
 
         <div className="border-r">
           <h2 className="text-xl font-semibold text-white flex items-center gap-2">
-            {/* <span className="text-blue-500 font-bold">DSJ</span>
-            <span className="text-blue-400">DSJEX</span>
-             */}
             <img className="h-6 text-2xl" src="/images/Logo.png" /><span className="text-gray-300">DSJ Exchange</span>
           </h2>
 

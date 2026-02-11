@@ -8,9 +8,7 @@ import { FaApple } from "react-icons/fa";
 import { IoLogoAndroid } from "react-icons/io";
 
 import React from 'react';
-// import { TrendingUp, Shield, Zap, Menu, X } from 'lucide-react';
-import { Swiper, SwiperSlide } from "swiper/react";
-import "swiper/css";
+
 
 const data = [
     {
@@ -109,7 +107,6 @@ const Bottomcard = [
 ]
 
 const HomeComponenet = () => {
-    const [isMenuOpen, setIsMenuOpen] = React.useState(false);
     return (
         <>
             <header>
